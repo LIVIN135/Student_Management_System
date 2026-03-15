@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Course List</title>
+        <link rel="icon" href="../assets/image/icon.svg" type="image/svg+xml">
+        <!-- <link rel="stylesheet" href="../css/style.css"> -->
+        <link rel="stylesheet" href="../css/base.css">
+        <link rel="stylesheet" href="../css/layout.css">
+        <link rel="stylesheet" href="../css/course_list.css">
+    </head>
+    <!-- <body> -->
+    <body onload="checkLogin()" >
+        <div>
+        <button onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+    </div>
+        <div>
+        <h2>Course List</h2>
+        </div>
+        <br>
+        <br>
+        <div class="table-wrapper">
+        <table border="1" id="courseTable" >
+            <thead>
+                <tr>
+                    <th>Course ID</th>
+                    <th>Course Name</th>
+                    <th>Credits</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody align="center">
+
+            </tbody>
+        </table>
+        </div>
+        <script src="../js/course_list.js"></script>
+        <script src="../js/auth.js"></script>
+
+    </body>
+</html>

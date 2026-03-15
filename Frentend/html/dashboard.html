@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="icon" href="../assets/image/icon.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body onload="checkLogin()">
+
+<!-- TOP NAVBAR -->
+<header class="navbar" margin-right="20px">
+    <table style="width: 100%;">
+        <tr>
+            <td style="text-align: left;">
+                <h1>Student Management System</h1>
+            </td>
+            <td style="text-align: right;">
+                <button class="logout-btn" onclick="logout()">Logout</button>
+            </td>
+        </tr>
+    </table>
+</header>
+
+<div class="container">
+    <p>Welcome, Admin!</p>
+</div>
+<!-- MENU BAR -->
+<!-- <nav class="menu-bar">
+    <button onclick="go('add_student.html')">Add Student</button>
+    <button onclick="go('studentlist.html')">View Students</button>
+    <button onclick="go('add_course.html')">Add Course</button>
+    <button onclick="go('courselist.html')">View Courses</button>
+    <button onclick="go('enroll_student.html')">Enroll Student</button>
+    <button onclick="go('student_enrollment.html')">View Enrollments</button>
+</nav> -->
+
+<div>
+    <h2><a href="add_student.html">Add Student</a></h2>
+    <h2><a href="studentlist.html">View Students</a> </h2>
+    <h2><a href="add_course.html">Add Course</a></h2>
+    <h2><a href="courselist.html">View Courses</a> </h2>
+    <h2> <a href="enroll_student.html">Enroll Student</a></h2>
+    <h2> <a href="student_enrollment.html"> View Enrollments </a></h2>
+</div>
+
+<!-- PAGE CONTENT -->
+
+<script src="../js/auth.js"></script>
+<script src="../js/dashboard.js"></script>
+</body>
+</html>

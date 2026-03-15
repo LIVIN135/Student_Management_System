@@ -1,0 +1,43 @@
+/* student-list.css */
+div {
+    display: flex;
+    /* flex-direction: column; */
+    margin-left: 2%;
+    
+}
+.table-wrapper {
+    width: 96%;
+    overflow-x: auto;
+
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+body {
+    margin: 10px;
+    padding: 10px;
+}
+
+button {
+    
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

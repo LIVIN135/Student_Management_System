@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Enrollments</title>
+    <link rel="icon" href="../assets/image/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/student_enrollment.css">
+</head>
+
+<body onload="checkLogin()">
+    <div>
+        <button onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+    </div>
+    <div>
+        <h2>All Student Enrollments</h2>
+    </div>
+
+    <br><br>
+    <div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Enrollment ID</th>
+                    <th>Student Name</th>
+                    <th>Course Name</th>
+                    <th>Credits</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody id="enrollTableBody">
+                <!-- Enrollments will be loaded here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="../js/student_enrollments.js"></script>
+    <script src="../js/auth.js"></script>
+
+</body>
+
+</html>

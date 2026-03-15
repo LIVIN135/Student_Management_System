@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student List</title>
+    <link rel="icon" href="../assets/image/icon.svg" type="image/svg+xml">
+    <!-- <link rel="stylesheet" href="../css/style.css"> -->
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/student_list.css">
+</head>
+
+<body onload="checkLogin()">
+    <div>
+        <button onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+    </div>
+    <div>
+        <h2>Student List</h2>
+    </div>
+    <br>
+    <br>
+    <div>
+        <input type="text" id="searchBox" placeholder="Search by name">
+        <button onclick="searchStudents()">Search</button>
+        <br><br>
+    </div>
+    <br>
+    <div>
+        <input type="text" id="deptBox" placeholder="Filter by department">
+        <button onclick="filterByDepartment()"> Filter </button>
+        <br><br>
+    </div>
+
+    <br><br>
+    <div class="table-wrapper">
+        <table border="1" id="studentTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Department</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Data will be inserted here -->
+            </tbody>
+        </table>
+    </div>
+
+
+
+    <script src="../js/student_list.js"></script>
+    <script src="../js/auth.js"></script>
+
+</body>
+
+</html>
